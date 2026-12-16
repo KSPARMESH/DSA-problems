@@ -50,6 +50,7 @@ Solving DSA related programs and problem solving..
 | [0002-add-two-numbers](https://github.com/KSPARMESH/DSA-problems/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/KSPARMESH/DSA-problems/tree/master/0009-palindrome-number) |
 | [0043-multiply-strings](https://github.com/KSPARMESH/DSA-problems/tree/master/0043-multiply-strings) |
+| [0062-unique-paths](https://github.com/KSPARMESH/DSA-problems/tree/master/0062-unique-paths) |
 | [0263-ugly-number](https://github.com/KSPARMESH/DSA-problems/tree/master/0263-ugly-number) |
 | [0728-self-dividing-numbers](https://github.com/KSPARMESH/DSA-problems/tree/master/0728-self-dividing-numbers) |
 | [0836-rectangle-overlap](https://github.com/KSPARMESH/DSA-problems/tree/master/0836-rectangle-overlap) |
@@ -338,6 +339,7 @@ Solving DSA related programs and problem solving..
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/KSPARMESH/DSA-problems/tree/master/0022-generate-parentheses) |
+| [0062-unique-paths](https://github.com/KSPARMESH/DSA-problems/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/KSPARMESH/DSA-problems/tree/master/0064-minimum-path-sum) |
 | [0198-house-robber](https://github.com/KSPARMESH/DSA-problems/tree/master/0198-house-robber) |
 | [0647-palindromic-substrings](https://github.com/KSPARMESH/DSA-problems/tree/master/0647-palindromic-substrings) |
@@ -384,4 +386,8 @@ Solving DSA related programs and problem solving..
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/KSPARMESH/DSA-problems/tree/master/0112-path-sum) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/KSPARMESH/DSA-problems/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
