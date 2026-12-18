@@ -75,6 +75,7 @@ Solving DSA related programs and problem solving..
 | [0015-3sum](https://github.com/KSPARMESH/DSA-problems/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/KSPARMESH/DSA-problems/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/KSPARMESH/DSA-problems/tree/master/0057-insert-interval) |
+| [0063-unique-paths-ii](https://github.com/KSPARMESH/DSA-problems/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/KSPARMESH/DSA-problems/tree/master/0064-minimum-path-sum) |
 | [0130-surrounded-regions](https://github.com/KSPARMESH/DSA-problems/tree/master/0130-surrounded-regions) |
 | [0164-maximum-gap](https://github.com/KSPARMESH/DSA-problems/tree/master/0164-maximum-gap) |
@@ -213,6 +214,7 @@ Solving DSA related programs and problem solving..
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/KSPARMESH/DSA-problems/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/KSPARMESH/DSA-problems/tree/master/0064-minimum-path-sum) |
 | [0130-surrounded-regions](https://github.com/KSPARMESH/DSA-problems/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/KSPARMESH/DSA-problems/tree/master/0200-number-of-islands) |
@@ -340,6 +342,7 @@ Solving DSA related programs and problem solving..
 | ------- |
 | [0022-generate-parentheses](https://github.com/KSPARMESH/DSA-problems/tree/master/0022-generate-parentheses) |
 | [0062-unique-paths](https://github.com/KSPARMESH/DSA-problems/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/KSPARMESH/DSA-problems/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/KSPARMESH/DSA-problems/tree/master/0064-minimum-path-sum) |
 | [0198-house-robber](https://github.com/KSPARMESH/DSA-problems/tree/master/0198-house-robber) |
 | [0647-palindromic-substrings](https://github.com/KSPARMESH/DSA-problems/tree/master/0647-palindromic-substrings) |
