@@ -45,6 +45,7 @@ Solving DSA related programs and problem solving..
 | [0455-assign-cookies](https://github.com/KSPARMESH/DSA-problems/tree/master/0455-assign-cookies) |
 | [0647-palindromic-substrings](https://github.com/KSPARMESH/DSA-problems/tree/master/0647-palindromic-substrings) |
 | [0876-middle-of-the-linked-list](https://github.com/KSPARMESH/DSA-problems/tree/master/0876-middle-of-the-linked-list) |
+| [1768-merge-strings-alternately](https://github.com/KSPARMESH/DSA-problems/tree/master/1768-merge-strings-alternately) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/KSPARMESH/DSA-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Math
 |  |
@@ -140,6 +141,7 @@ Solving DSA related programs and problem solving..
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/KSPARMESH/DSA-problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/KSPARMESH/DSA-problems/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/KSPARMESH/DSA-problems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1768-merge-strings-alternately](https://github.com/KSPARMESH/DSA-problems/tree/master/1768-merge-strings-alternately) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/KSPARMESH/DSA-problems/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/KSPARMESH/DSA-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/KSPARMESH/DSA-problems/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
