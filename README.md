@@ -16,6 +16,7 @@ Solving DSA related programs and problem solving..
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/KSPARMESH/DSA-problems/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/KSPARMESH/DSA-problems/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [3483-unique-3-digit-even-numbers](https://github.com/KSPARMESH/DSA-problems/tree/master/3483-unique-3-digit-even-numbers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KSPARMESH/DSA-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/KSPARMESH/DSA-problems/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/KSPARMESH/DSA-problems/tree/master/3731-find-missing-elements) |
 ## Linked List
@@ -114,6 +115,7 @@ Solving DSA related programs and problem solving..
 |  |
 | ------- |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/KSPARMESH/DSA-problems/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KSPARMESH/DSA-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Recursion
 |  |
 | ------- |
@@ -146,6 +148,7 @@ Solving DSA related programs and problem solving..
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/KSPARMESH/DSA-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/KSPARMESH/DSA-problems/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3498-reverse-degree-of-a-string](https://github.com/KSPARMESH/DSA-problems/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KSPARMESH/DSA-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
 | ------- |
@@ -157,6 +160,7 @@ Solving DSA related programs and problem solving..
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/KSPARMESH/DSA-problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/KSPARMESH/DSA-problems/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/KSPARMESH/DSA-problems/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KSPARMESH/DSA-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/KSPARMESH/DSA-problems/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/KSPARMESH/DSA-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Heap (Priority Queue)
@@ -388,6 +392,7 @@ Solving DSA related programs and problem solving..
 | [0409-longest-palindrome](https://github.com/KSPARMESH/DSA-problems/tree/master/0409-longest-palindrome) |
 | [0455-assign-cookies](https://github.com/KSPARMESH/DSA-problems/tree/master/0455-assign-cookies) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/KSPARMESH/DSA-problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KSPARMESH/DSA-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/KSPARMESH/DSA-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Tree
 |  |
