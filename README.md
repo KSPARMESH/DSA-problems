@@ -48,6 +48,7 @@ Solving DSA related programs and problem solving..
 | [0876-middle-of-the-linked-list](https://github.com/KSPARMESH/DSA-problems/tree/master/0876-middle-of-the-linked-list) |
 | [1768-merge-strings-alternately](https://github.com/KSPARMESH/DSA-problems/tree/master/1768-merge-strings-alternately) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/KSPARMESH/DSA-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3884-first-matching-character-from-both-ends](https://github.com/KSPARMESH/DSA-problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
 | ------- |
@@ -150,6 +151,7 @@ Solving DSA related programs and problem solving..
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/KSPARMESH/DSA-problems/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3498-reverse-degree-of-a-string](https://github.com/KSPARMESH/DSA-problems/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KSPARMESH/DSA-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3884-first-matching-character-from-both-ends](https://github.com/KSPARMESH/DSA-problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
