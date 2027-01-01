@@ -373,6 +373,7 @@ Solving DSA related programs and problem solving..
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/KSPARMESH/DSA-problems/tree/master/0278-first-bad-version) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/KSPARMESH/DSA-problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 ## Sliding Window
 |  |
@@ -410,4 +411,8 @@ Solving DSA related programs and problem solving..
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/KSPARMESH/DSA-problems/tree/master/0062-unique-paths) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/KSPARMESH/DSA-problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
