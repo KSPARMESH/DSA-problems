@@ -13,6 +13,7 @@ Solving DSA related programs and problem solving..
 | [0409-longest-palindrome](https://github.com/KSPARMESH/DSA-problems/tree/master/0409-longest-palindrome) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/KSPARMESH/DSA-problems/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/KSPARMESH/DSA-problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1796-second-largest-digit-in-a-string](https://github.com/KSPARMESH/DSA-problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/KSPARMESH/DSA-problems/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/KSPARMESH/DSA-problems/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [3483-unique-3-digit-even-numbers](https://github.com/KSPARMESH/DSA-problems/tree/master/3483-unique-3-digit-even-numbers) |
@@ -146,6 +147,7 @@ Solving DSA related programs and problem solving..
 | [1021-remove-outermost-parentheses](https://github.com/KSPARMESH/DSA-problems/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/KSPARMESH/DSA-problems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1768-merge-strings-alternately](https://github.com/KSPARMESH/DSA-problems/tree/master/1768-merge-strings-alternately) |
+| [1796-second-largest-digit-in-a-string](https://github.com/KSPARMESH/DSA-problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/KSPARMESH/DSA-problems/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/KSPARMESH/DSA-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/KSPARMESH/DSA-problems/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
